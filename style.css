@@ -73,3 +73,8 @@ footer .logo{display:inline-block}
  .why ul{grid-template-columns:repeat(2,1fr)}
  .track .ph{flex-basis:85%}
 }
+/* Logo size: change the height values to make it bigger or smaller */
+.logo-ph.loaded{aspect-ratio:auto;width:auto;overflow:visible}
+.logo-ph.loaded img{position:static;display:block;width:auto;height:90px;max-width:240px}
+@media (max-width:760px){.logo-ph.loaded img{height:72px}}
+footer.wrap{width:100%;background:var(--navy);color:#fff;padding-inline:1.25rem}
