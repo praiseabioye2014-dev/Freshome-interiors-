@@ -1,5 +1,5 @@
 // CHANGE THIS: your WhatsApp number with country code, digits only (no + or spaces)
-const WHATSAPP_NUMBER = "08146772397";
+const WHATSAPP_NUMBER = "2348146772397";
 
 document.querySelectorAll(".wa").forEach(link => {
   const item = link.dataset.item;
