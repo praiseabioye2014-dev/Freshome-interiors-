@@ -81,5 +81,4 @@ footer.wrap{width:100%;background:var(--navy);color:#fff;padding-inline:1.25rem}
 .hero-title {
   font-family: 'Berkshire Swash', serif;
   font-size: clamp(2.5rem, 6vw, 4.5rem);
-  line-height: 1.15;
 }
