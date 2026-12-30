@@ -1,7 +1,7 @@
 :root{--blue:#0b4ea2;--navy:#06285a;--green:#0c8a62;--tint:#f5f7fa;--ink:#1f2937}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Berkshire Swash',sans-serif;color:var(--ink);line-height:1.6}
+body{font-family:Berkshire Swash,serif; Poppins,sans-serif;color:var(--ink);line-height:1.6}
 svg[hidden]{display:none}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
 section{padding-block:3.5rem}
@@ -18,8 +18,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2p
 .green{background:var(--green)}
 .blue{background:var(--blue)}
 .small{font-size:.75rem;padding:.5rem 1rem;margin-top:.6rem}
-.hero{color:#fff;background:linear-gradient(90deg,rgba(15,10,5,.88),rgba(15,10,5,.2)),url("https://i.ibb.co/8LmDN39h/IMG-20261228-WA0026.jpg") center/cover,#3b2f26;padding-bottom:3rem}
+.hero{color:#fff;background:linear-gradient(90deg,rgba(15,10,5,.88),rgba(15,10,5,.2)),url("https://i.ibb.co/WpYWZXb7/IMG-20261228-WA0026.jpg") center/cover,#3b2f26;padding-bottom:3rem}
 nav{display:flex;justify-content:space-between;align-items:center;padding-block:1rem;position:relative}
+.hero-title{font-family: Berkshire Swash,serif; font-family: clamp(22.5rem, 6vw, 4.5rem) line-height:1.15;}
 .links{display:flex;align-items:center;gap:1.8rem;font-size:.85rem}
 .links .btn{margin:0;padding:.6rem 1.1rem}
 .menu{display:none;background:none;border:0;color:inherit;font-size:1.8rem}
@@ -44,7 +45,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding-block:
 .mosaic{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
 .mosaic .ph{grid-column:span 2}
 .mosaic .ph:nth-child(-n+2){grid-column:span 3}
-.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;text-align:left}
+.picks{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:2rem;text-align:left}
 .picks .ph{aspect-ratio:1;margin-bottom:.6rem}
 .picks p{font-size:.8rem}
 .vision{background:linear-gradient(90deg,rgba(255,255,255,.95) 40%,rgba(255,255,255,.3)),url("https://i.ibb.co/fVMqvYcY/80e89e8d24e5acfb3a4286685f5f4a86.jpg") center/cover,#e8e2d8}
@@ -77,8 +78,5 @@ footer .logo{display:inline-block}
 .logo-ph.loaded{aspect-ratio:auto;width:auto;overflow:visible}
 .logo-ph.loaded img{position:static;display:block;width:auto;height:90px;max-width:240px}
 @media (max-width:760px){.logo-ph.loaded img{height:72px}}
+/* Dark footer */
 footer.wrap{width:100%;background:var(--navy);color:#fff;padding-inline:1.25rem}
-.hero-title {
-  font-family: 'Berkshire Swash', serif;
-  font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.15;
-}
