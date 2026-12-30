@@ -1,7 +1,7 @@
 :root{--blue:#0b4ea2;--navy:#06285a;--green:#0c8a62;--tint:#f5f7fa;--ink:#1f2937}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Berkshire Swash', serif;Poppins,sans-serif;color:var(--ink);line-height:1.6}
+body{font-family:Berkshire Swash',sans-serif;color:var(--ink);line-height:1.6}
 svg[hidden]{display:none}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
 section{padding-block:3.5rem}
@@ -80,5 +80,5 @@ footer .logo{display:inline-block}
 footer.wrap{width:100%;background:var(--navy);color:#fff;padding-inline:1.25rem}
 .hero-title {
   font-family: 'Berkshire Swash', serif;
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.15;
 }
